@@ -4,11 +4,12 @@
 * Should be styled adequately
 
 
-## 2. Heroku 
+## 2. Production ReadMe
+
+
+
+## 3. Heroku 
 * Create and post on Heroku
-
-
-## 3. Production ReadMe
 
 
 ## 4. Cart CRUD (2 days)
