@@ -55,14 +55,14 @@
  		}	
 	     },
        },
-       session: {
-          session: { currentUserId: 1 }
-       },
+       ui: {
+	  loading: true/false
+	     },
        errors: {
           login: [“Incorrect username/password combination”]
 	     },
-       ui: {
-	  loading: true/false
-	     }
+       session: {
+          session: { currentUserId: 1 }
+       }
 }
 ```
