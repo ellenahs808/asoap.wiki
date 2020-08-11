@@ -1,6 +1,6 @@
 ## `users`
 
-| **column name  |  data type** | details** |
+| **column name**  |  **data type** | **details** |
 |--- |---|---|
 | id  | integer  |  not null, primary key |
 | first_name | string | not null |
@@ -17,7 +17,7 @@
 
 ## `products`
 
-| **column name ** |  **data type** |  **details** |
+| **column_name** |  **data type** |  **details** |
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  name |  string | not null, indexed  |
@@ -36,7 +36,7 @@
 
 
 ## `shopping_carts`
-| **column name ** |  **data type** |  **details** |
+| **column_name** |  **data type** |  **details** |
 |---|---|---|
 |  id |  integer |  not null, primary key |
 |  `user_id` |  integer |  not null, indexed, foreign key |
@@ -51,7 +51,7 @@
 
 
 ## `cart_items`
-| **column name ** |  **data type** |  **details** |
+| **column_name** |  **data type** |  **details** |
 |---|---|---|
 |  id | integer  |  not null, primary key |
 |  `cart_id` |  integer | not null, indexed, foreign key  |
@@ -68,7 +68,7 @@
 
 ## `categories`
 
-| **column name ** |  **data type** |  **details** |
+| **column_name** |  **data type** |  **details** |
 |---|---|---|
 |  id |  integer |  not null, primary key |
 |  created_at |  datetime |  not null |
@@ -76,7 +76,7 @@
 
 ## `sub_categories`
 
-| **column name ** |  **data type** |  **details** |
+| **column_name** |  **data type** |  **details** |
 |---|---|---|
 |  id |  integer |  not null, primary key |
 |  created_at |  datetime |  not null |
