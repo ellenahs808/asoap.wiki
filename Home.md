@@ -10,8 +10,14 @@
 * Create: 
 * Read:
 * Update:
-* Delete: Users should be able to delete item/s on their cart
+* Delete: 
 
 ## 3.  Search (2 days)
+* Users should be able to search for any items using keywords
+* It should include a "Did you mean: " section based on keywords
+* It should include suggested items
+
 
 ## 4. See nearby stores (2 days)
+* Users should be able to search nearby stores
+* Users should be able to search by city, state or post code
