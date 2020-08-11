@@ -25,11 +25,12 @@
 | price | float | not null |   
 | size | string | not null |
 | category_id | integer | not null, indexed, unique |
+| sub_category_id | integer | not null, indexed, unique |
 | created_at  | datetime  |  not null |
 | updated_at  |  datetime |  not null |
 
 * index on name
-* index on category_id, unique: true
+* index on [:category_id, :sub_category_id], unique: true
 
 
 
