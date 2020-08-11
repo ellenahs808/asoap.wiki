@@ -1,4 +1,4 @@
-```javascript...```
+```javascript...
 {
        entities: {
 	    users: {
@@ -53,6 +53,16 @@
 		   productId: 2,
 		   quantity: 8,
  		}	
+	     },
+       },
+       session: {
+          session: { currentUserId: 1 }
+       },
+       errors: {
+          login: [“Incorrect username/password”]
+	     },
+       ui: {
+	  loading: true/false
 	     }
 }
-...
+```
