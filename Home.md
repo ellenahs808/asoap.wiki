@@ -21,3 +21,6 @@
 ## 4. See nearby stores (2 days)
 * Users should be able to search nearby stores
 * Users should be able to search by city, state or post code
+
+## 5. Subscribe (2 days)
+* Users should be able to subscribe by entering a valid email address
