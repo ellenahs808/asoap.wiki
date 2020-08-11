@@ -9,6 +9,9 @@
 |  created_at | datetime  |  not null |
 | updated_at | datetime | not null |
 
+* index on email, unique: true
+* index on session_token, unique: true
+
 
 ## Items
 
@@ -19,3 +22,15 @@
 |  description |  text | not null  |
 | created_at  | datetime  |  not null |
 | updated_at  |  datetime |  not null |
+
+* index on id, unique: true
+* index on name
+
+## Cart
+|  column name | data type  | details  |
+|---|---|---|
+|  id | integer  |  not null |
+|  user_id |  integer | not null, indexed, foreign key  |
+|  item_id | integer  |  not null, indexed, foreign key |
+|  created_at |  datetime |  not null |
+|  updated_at | datetime  |  not null |
