@@ -59,7 +59,7 @@
           session: { currentUserId: 1 }
        },
        errors: {
-          login: [“Incorrect username/password”]
+          login: [“Incorrect username/password combination”]
 	     },
        ui: {
 	  loading: true/false
