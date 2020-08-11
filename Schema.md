@@ -49,7 +49,7 @@
 * index on [:user_id, :product_id], unique: true
 
 
-## cart_products
+## cart_items
 |  column name | data type  | details  |
 |---|---|---|
 |  id | integer  |  not null, primary key |
@@ -66,6 +66,14 @@
 
 
 ## categories
+
+|  column name | data type  | details  |
+|---|---|---|
+|  id |  integer |  not null, primary key |
+|  created_at |  datetime |  not null |
+|  updated_at | datetime  |  not null |
+
+## sub_categories
 
 |  column name | data type  | details  |
 |---|---|---|
