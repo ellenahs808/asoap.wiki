@@ -18,25 +18,25 @@
              products: {
 		1: { 
 		   id: 1, 
-                   name: "Gentle Facial Cleansing Milk"
+                   name: "Gentle Facial Cleansing Milk",
 		   category: "Skin",
                    subCategory: "Cleanse"
 		},
 		2: { 
 		   id: 2,
-		   name: "Shine"
+		   name: "Shine",
 		   category: "Hair",
                    subCategory: "Groom"
 		},
 		3: { 
 		   id: 3,
-		   name: "Herbal Deodorant"
+		   name: "Herbal Deodorant",
 		   category: "Body & Hand",
                    subCategory: "Personal Care"
 		},
                 4: {
                    id: 4,
-		   name: "Marrakech Intense Perfum"
+		   name: "Marrakech Intense Perfum",
 		   category: "Fragrance"
                 }
 	     },
