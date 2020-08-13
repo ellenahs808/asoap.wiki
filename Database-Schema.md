@@ -1,6 +1,6 @@
 ## `users`
 
-| **column name**  |  **data type** | **details** |
+| **`column name`**  |  **`data type`** | **`details`** |
 |--- |---|---|
 | id  | integer  |  not null, primary key |
 | first_name | string | not null |
@@ -17,7 +17,7 @@
 
 ## `products`
 
-| **column_name** |  **data type** |  **details** |
+| **`column name`**  |  **`data type`** | **`details`** |
 |---|---|---|
 |  id | integer  | not null, primary key  |
 |  name |  string | not null, indexed  |
@@ -36,7 +36,7 @@
 
 
 ## `shopping_carts`
-| **column_name** |  **data type** |  **details** |
+| **`column name`**  |  **`data type`** | **`details`** |
 |---|---|---|
 |  id |  integer |  not null, primary key |
 |  `user_id` |  integer |  not null, indexed, foreign key |
@@ -45,13 +45,13 @@
 | created_at  |  datetime |  not null |
 | updated_at  | datetime  |  not null |
 
-* user_id references users
-* product_id references products
-* index on [:user_id, :product_id], unique: true
+* `user_id` references users
+* `product_id` references products
+* index on [`:user_id`, `:product_id`], unique: true
 
 
 ## `cart_items`
-| **column_name** |  **data type** |  **details** |
+| **`column name`**  |  **`data type`** | **`details`** |
 |---|---|---|
 |  id | integer  |  not null, primary key |
 |  `cart_id` |  integer | not null, indexed, foreign key  |
@@ -61,14 +61,14 @@
 |  updated_at | datetime  |  not null |
 
 
-* cart_id references shopping_carts
-* product_id references products
-* index on [:user_id, :product_id], unique: true
+* `cart_id` references shopping_carts
+* `product_id` references products
+* index on [`:user_id`, `:product_id`], unique: true
 
 
 ## `categories`
 
-| **column_name** |  **data type** |  **details** |
+| **`column name`**  |  **`data type`** | **`details`** |
 |---|---|---|
 |  id |  integer |  not null, primary key |
 |  created_at |  datetime |  not null |
@@ -76,7 +76,7 @@
 
 ## `sub_categories`
 
-| **column_name** |  **data type** |  **details** |
+| **`column name`**  |  **`data type`** | **`details`** |
 |---|---|---|
 |  id |  integer |  not null, primary key |
 |  created_at |  datetime |  not null |
