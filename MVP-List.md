@@ -1,3 +1,7 @@
+Asoap, an Aesop clone, is an ecommerce application that allows users to shop the finest quality of skin, hair and body care products that is safe and environmental friendly.
+
+
+
 ## 1. User Auth (3 days)
 * Users can sign up, sign in and logout
 * Should have a demo user 
