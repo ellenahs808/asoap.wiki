@@ -5,7 +5,7 @@
 # API Endpoints
 
 ## users
-* GET /api/users 
+* GET /api/users - returns user page including recent orders
 * POST/api/users - sign up
 
 ## session
@@ -13,7 +13,11 @@
 * DELETE /api/session - log out
 
 ## products 
+* INDEX /api/products/ - returns all products sorted by category
+* SHOW /api/products/:id - returns individual product and its details
 
-
-## shopping_carts 
-
+## cart_items
+* GET /api/cart_items - returns all items in shopping cart
+* POST /api/cart_items - creates a new cart item
+* PATCH /api/cart_items/:id - updates a cart item
+* DELETE /api/cart_items/:id - removes cart item
