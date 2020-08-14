@@ -5,7 +5,6 @@ Asoap, an Aesop clone, is an ecommerce application that allows users to exclusiv
 ## 1. User Auth (3 days)
 * Users can sign up, sign in and logout
 * Should have a demo user 
-* Should be styled adequately
 
 
 ## 2. Production ReadMe
@@ -17,18 +16,19 @@ Asoap, an Aesop clone, is an ecommerce application that allows users to exclusiv
 
 
 
-## 4. Cart CRUD (2 days)
+## 4. Products Index and Show page (3 days)
+* Users can view Aesop product lists
+* Users can view individual products and its details
+* Products can be sorted by their categories in the index page
+
+
+
+## 5. Cart CRUD (2 days)
 * Users can create, update, and delete items on their cart
 * Create: Users can add products to their cart
 * Update: Users can update the quantity of products in their cart
 * Delete: User can remove products from their cart
 
-
-
-## 5. Products Index and Show page (3 days)
-* Users can view Aesop product lists
-* Users can view individual products and its details
-* Products can be sorted by their categories in the index page
 
 
 
@@ -45,6 +45,6 @@ Asoap, an Aesop clone, is an ecommerce application that allows users to exclusiv
 
 
 
-## 8. See nearby stores (2 days)
+## 8. Bonus: See nearby stores (2 days)
 * Users can search nearby stores
 * Users can search by city, state or post code
