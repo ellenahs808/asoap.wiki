@@ -18,6 +18,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `ProfileComponent`
 * `/products`
     * `ProductIndex`
-        * `ProductIndexItem`
+* `/products/:productId`
+    * `ProductIndexItem`
 * `/cart`
     * `cartIndex`
