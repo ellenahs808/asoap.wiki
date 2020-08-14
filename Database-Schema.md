@@ -8,10 +8,11 @@
 |  `email` | string  |  not null, indexed, unique |
 |  `password_digest` |  string |  not null |
 | `session_token`  |  string | not null, indexed, unique  |
+| `order_history` | text | not null, indexed |
 |  `created_at` | datetime  |  not null |
 | `updated_at` | datetime | not null |
 
-* index on `[:email, :session_token], unique: true`
+* index on `[:email, :session_token, :order_history], unique: true`
 
 
 
@@ -24,6 +25,7 @@
 |  `description` |  text | not null  |
 | `price` | float | not null |   
 | `size` | string | not null |
+| `instructions` | text | not null |
 | `category_id` | integer | not null, indexed, unique |
 | `sub_category_id` | integer | not null, indexed, unique |
 | `created_at`  | datetime  |  not null |
