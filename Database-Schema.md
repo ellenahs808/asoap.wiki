@@ -8,7 +8,6 @@
 |  `email` | string  |  not null, indexed, unique |
 |  `password_digest` |  string |  not null |
 | `session_token`  |  string | not null, indexed, unique  |
-| `order_history` | text | not null, indexed |
 |  `created_at` | datetime  |  not null |
 | `updated_at` | datetime | not null |
 
@@ -83,3 +82,16 @@
 |  `name` |  string |  not null |
 |  `created_at` |  datetime |  not null |
 |  `updated_at` | datetime  |  not null |
+
+
+## `orders`
+
+| **column name**  |  **data type** | **details** |
+|---|---|---|
+|  `id` |  integer |  not null, primary key |
+| `cart_id` | integer | not null, indexed, foreign key
+|  `created_at` | datetime  |  not null |
+| `updated_at` | datetime | not null |
+
+* `cart_id` references `shopping carts`
+* index on `cart_id, unique: true`
