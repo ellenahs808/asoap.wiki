@@ -11,7 +11,7 @@
 |  `created_at` | datetime  |  not null |
 | `updated_at` | datetime | not null |
 
-* index on `[:email, :session_token, :order_history], unique: true`
+* index on `[:email, :session_token], unique: true`
 
 
 
