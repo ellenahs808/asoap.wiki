@@ -21,17 +21,23 @@
 |---|---|---|
 |  `id` | integer  | not null, primary key  |
 |  `name` |  string | not null, indexed  |
+|  `category` |  string | not null, indexed  |
+|  `sub_category` |  string | not null, indexed  |
 |  `description` |  text | not null  |
-| `price` | float | not null |   
-| `size` | string | not null |
-| `instructions` | text | not null |
-| `category_id` | integer | not null, indexed, unique |
-| `sub_category_id` | integer | not null, indexed, unique |
+| `size` | string | not null |   
+| `price` | float | not null |
+| `how_to_use` | text | not null |
+| `key_ingredients` | text | not null |
+| `suited_to` | string |  |
+| `skin_feel` | string |  |
+| `dosage` | string |  |
+| `texture` | string |  |
+| `aroma` | string |  |
 | `created_at`  | datetime  |  not null |
 | `updated_at`  |  datetime |  not null |
 
-* index on `name`
-* index on `[:category_id, :sub_category_id], unique: true`
+* index on `name, unique: true`
+* index on `[:category, :sub_category]`
 
 
 
@@ -65,23 +71,6 @@
 * index on `[:user_id, :product_id], unique: true`
 
 
-## `categories`
-
-| **column name**  |  **data type** | **details** |
-|---|---|---|
-|  `id` |  integer |  not null, primary key |
-|  `name` |  string |  not null |
-|  `created_at` |  datetime |  not null |
-|  `updated_at` | datetime  |  not null |
-
-## `sub_categories`
-
-| **column name**  |  **data type** | **details** |
-|---|---|---|
-|  `id` |  integer |  not null, primary key |
-|  `name` |  string |  not null |
-|  `created_at` |  datetime |  not null |
-|  `updated_at` | datetime  |  not null |
 
 
 ## `orders`
