@@ -1,6 +1,6 @@
 # Welcome to the Aesoap wiki! :)
 
-[Aesop Live](https://www.aesop.com/us/)
+[Aesop Live](https://asoap.herokuapp.com/)
 
 * [MVP List](https://github.com/ellenahs808/Aesoap/wiki/MVP-List)
 * [Database Schema](https://github.com/ellenahs808/Aesoap/wiki/Database-Schema)
