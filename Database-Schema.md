@@ -43,7 +43,7 @@
 
 
 
-## `cart_items`
+## `carts`
 | **column name**  |  **data type** | **details** |
 |---|---|---|
 |  `id` | integer  |  not null, primary key |
